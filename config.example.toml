@@ -1,0 +1,16 @@
+# Copy this file to `config.toml` and fill in your key.
+#   cp config.example.toml config.toml
+#
+# `config.toml` is gitignored, so your key never lands in a commit or your
+# shell history. Get a key at https://console.anthropic.com/
+#
+# Without a key, the AI agents fall back to deterministic logic and the demo
+# still runs fully offline.
+#
+# NOTE: a plaintext file on disk is fine for a local demo but is NOT a secrets
+# manager. For anything real, inject the key from your platform's secret store,
+# OS keychain, or CI secret instead of storing it in a file.
+
+[anthropic]
+api_key = ""
+# model = "claude-sonnet-5"   # optional; default is claude-opus-4-8

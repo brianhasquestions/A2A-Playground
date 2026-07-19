@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2a-demos"
+version = "0.1.0"
+description = "Minimal, working A2A (Agent2Agent) protocol demos and examples."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "anthropic",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["a2a"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+# pycodestyle errors (E) + warnings (W) cover PEP 8; pyflakes (F) catches
+# unused imports/names and other correctness issues.
+select = ["E", "W", "F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Silence one known third-party deprecation from Starlette's TestClient; keep
+# all other warnings visible.
+filterwarnings = [
+    "ignore:Using `httpx` with `starlette.testclient`:",
+]

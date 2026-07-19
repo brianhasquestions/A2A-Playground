@@ -1,0 +1,16 @@
+# Secrets / local config — never commit these
+config.toml
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+build/
+
+# Editor / tool local settings
+.claude/settings.local.json

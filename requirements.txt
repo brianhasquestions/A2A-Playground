@@ -1,0 +1,4 @@
+# Runtime deps come from pyproject.toml via the editable install.
+# Install everything with:
+#   pip install -e .
+-e .
